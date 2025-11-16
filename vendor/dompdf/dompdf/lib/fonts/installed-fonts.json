@@ -1,0 +1,15 @@
+{
+    "noto sans": {
+        "100_italic": "C:\\Users\\Admin\\Herd\\madeeasy\\vendor\\dompdf\\dompdf\/lib\/fonts\/noto_sans_100_italic_33678f31f9394a0568d99301a0642edc",
+        "200_italic": "C:\\Users\\Admin\\Herd\\madeeasy\\vendor\\dompdf\\dompdf\/lib\/fonts\/noto_sans_200_italic_323103755dfde6355fa7b54223431d18",
+        "300_italic": "C:\\Users\\Admin\\Herd\\madeeasy\\vendor\\dompdf\\dompdf\/lib\/fonts\/noto_sans_300_italic_19080c8c26d1f062faf7cfac3a02d547",
+        "italic": "C:\\Users\\Admin\\Herd\\madeeasy\\vendor\\dompdf\\dompdf\/lib\/fonts\/noto_sans_italic_7d4ac8576e7aa167a5cceb07bec825dd",
+        "500_italic": "C:\\Users\\Admin\\Herd\\madeeasy\\vendor\\dompdf\\dompdf\/lib\/fonts\/noto_sans_500_italic_c5e90f4cec8ed7c2f50b1b30b3f3f93c",
+        "600_italic": "C:\\Users\\Admin\\Herd\\madeeasy\\vendor\\dompdf\\dompdf\/lib\/fonts\/noto_sans_600_italic_2dd62fb09cf7ded9e0c5320cc6798da7",
+        "bold_italic": "C:\\Users\\Admin\\Herd\\madeeasy\\vendor\\dompdf\\dompdf\/lib\/fonts\/noto_sans_bold_italic_7691034e425cab0397ced8c2985818b6",
+        "800_italic": "C:\\Users\\Admin\\Herd\\madeeasy\\vendor\\dompdf\\dompdf\/lib\/fonts\/noto_sans_800_italic_bd115c3ae20723e2f911987fa4e235ba",
+        "900_italic": "C:\\Users\\Admin\\Herd\\madeeasy\\vendor\\dompdf\\dompdf\/lib\/fonts\/noto_sans_900_italic_9b50134435e228a4d86e1ba56f1bc8b3",
+        "100": "C:\\Users\\Admin\\Herd\\madeeasy\\vendor\\dompdf\\dompdf\/lib\/fonts\/noto_sans_100_b69ae44cd595c285e6372c7d7768d5de",
+        "200": "noto_sans_200_9a44da72bf04833673b9263a02d682bf"
+    }
+}
